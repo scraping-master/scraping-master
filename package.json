@@ -1,0 +1,48 @@
+{
+  "name": "scraping-master",
+  "version": "0.1.11",
+  "description": "An awesome package that makes scraping easy",
+  "main": "dist/browser.js",
+  "types": "browser.d.ts",
+  "files": [
+    "dist",
+    "browser.d.ts"
+  ],
+  "scripts": {
+    "build": "webpack",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scraping-master/scraping-master.git"
+  },
+  "keywords": [
+    "scraping",
+    "web",
+    "scrape"
+  ],
+  "author": "scraping-master",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/scraping-master/scraping-master/issues"
+  },
+  "homepage": "https://github.com/scraping-master/scraping-master#readme",
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "babel-loader": "^10.0.0",
+    "dotenv-webpack": "^8.1.1",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-obfuscator": "^3.5.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.75.1",
+    "puppeteer": "^24.25.0",
+    "ws": "^8.18.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
